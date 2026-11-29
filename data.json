@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T09:56:22.317531Z",
+  "timestamp": "2026-11-29T09:59:22.928683Z",
   "signals": [
     {
       "id": 1260272,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1260272",
       "author": "warmheartli",
       "created": 1795751423,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -20,7 +20,7 @@
       "url": "https://www.v2ex.com/t/1258344",
       "author": "Jack66",
       "created": 1795082985,
-      "daysAgo": 8,
+      "daysAgo": 9,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -33,14 +33,14 @@
       "url": "https://www.v2ex.com/t/1258054",
       "author": "corgiyun",
       "created": 1794992545,
-      "daysAgo": 10,
+      "daysAgo": 11,
       "budget": null,
       "techs": [
         "AI"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258054  Final URL: https://www.v2ex.com/t/1258054  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258054  Final URL: https://www.v2ex.com/t/1258054  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
     },
     {
       "id": 1257211,
@@ -48,7 +48,7 @@
       "url": "https://www.v2ex.com/t/1257211",
       "author": "xuehualjx",
       "created": 1794730749,
-      "daysAgo": 13,
+      "daysAgo": 14,
       "budget": null,
       "techs": [
         "React",
@@ -66,7 +66,7 @@
       "url": "https://www.v2ex.com/t/1257148",
       "author": "ynp1980",
       "created": 1794705049,
-      "daysAgo": 13,
+      "daysAgo": 14,
       "budget": null,
       "techs": [],
       "contacts": [],
