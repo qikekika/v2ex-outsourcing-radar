@@ -1,18 +1,44 @@
 {
-  "timestamp": "2026-11-30T11:15:45.966429Z",
+  "timestamp": "2026-12-01T18:51:28.330011Z",
   "signals": [
+    {
+      "id": 1261374,
+      "title": "[需求找人] 爬数据，有人能接吗？",
+      "url": "https://www.v2ex.com/t/1261374",
+      "author": "DevYuFeng",
+      "created": 1796130655,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261374  Final URL: https://www.v2ex.com/t/1261374  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
+    {
+      "id": 1261128,
+      "title": "找个靠谱的设计",
+      "url": "https://www.v2ex.com/t/1261128",
+      "author": "yozi",
+      "created": 1796088001,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261128  Final URL: https://www.v2ex.com/t/1261128  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
     {
       "id": 1260272,
       "title": "想找人设计生产一个带对讲功能的智能手表设备，有 OPC 接单吗？",
       "url": "https://www.v2ex.com/t/1260272",
       "author": "warmheartli",
       "created": 1795751423,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1260249,
@@ -20,12 +46,12 @@
       "url": "https://www.v2ex.com/t/1260249",
       "author": "Dionysus19",
       "created": 1795749301,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     },
     {
       "id": 1258344,
@@ -33,12 +59,12 @@
       "url": "https://www.v2ex.com/t/1258344",
       "author": "Jack66",
       "created": 1795082985,
-      "daysAgo": 11,
+      "daysAgo": 12,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258344  Final URL: https://www.v2ex.com/t/1258344  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258344  Final URL: https://www.v2ex.com/t/1258344  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1258054,
@@ -46,7 +72,7 @@
       "url": "https://www.v2ex.com/t/1258054",
       "author": "corgiyun",
       "created": 1794992545,
-      "daysAgo": 12,
+      "daysAgo": 13,
       "budget": null,
       "techs": [
         "AI"
@@ -54,44 +80,10 @@
       "contacts": [],
       "urgent": false,
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258054  Final URL: https://www.v2ex.com/t/1258054  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1257211,
-      "title": "[接外包 / 分包合作] 4 年+ 前端/全栈开发，React / Electron / Node.js / AI，寻求长期技术合作",
-      "url": "https://www.v2ex.com/t/1257211",
-      "author": "xuehualjx",
-      "created": 1794730749,
-      "daysAgo": 15,
-      "budget": null,
-      "techs": [
-        "React",
-        "Node.js",
-        "AI",
-        "Electron"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1257211  Final URL: https://www.v2ex.com/t/1257211  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1257148,
-      "title": "[招人] X、Reddit 海外推广运营，日结 200 起，可长期合作",
-      "url": "https://www.v2ex.com/t/1257148",
-      "author": "ynp1980",
-      "created": 1794705049,
-      "daysAgo": 15,
-      "budget": null,
-      "techs": [],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1257148  Final URL: https://www.v2ex.com/t/1257148  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     }
   ],
   "techs": [
-    "AI",
-    "Electron",
-    "Node.js",
-    "React"
+    "AI"
   ],
   "total_fetched": 10,
   "total_signals": 6
