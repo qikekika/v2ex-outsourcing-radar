@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T18:51:28.330011Z",
+  "timestamp": "2026-12-03T00:03:02.181228Z",
   "signals": [
     {
       "id": 1261374,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1261374",
       "author": "DevYuFeng",
       "created": 1796130655,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -20,7 +20,7 @@
       "url": "https://www.v2ex.com/t/1261128",
       "author": "yozi",
       "created": 1796088001,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -33,7 +33,7 @@
       "url": "https://www.v2ex.com/t/1260272",
       "author": "warmheartli",
       "created": 1795751423,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -46,12 +46,12 @@
       "url": "https://www.v2ex.com/t/1260249",
       "author": "Dionysus19",
       "created": 1795749301,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
     },
     {
       "id": 1258344,
@@ -59,7 +59,7 @@
       "url": "https://www.v2ex.com/t/1258344",
       "author": "Jack66",
       "created": 1795082985,
-      "daysAgo": 12,
+      "daysAgo": 13,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -72,7 +72,7 @@
       "url": "https://www.v2ex.com/t/1258054",
       "author": "corgiyun",
       "created": 1794992545,
-      "daysAgo": 13,
+      "daysAgo": 14,
       "budget": null,
       "techs": [
         "AI"
