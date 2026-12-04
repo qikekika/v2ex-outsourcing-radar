@@ -1,13 +1,28 @@
 {
-  "timestamp": "2026-12-03T00:03:02.181228Z",
+  "timestamp": "2026-12-04T02:57:22.757371Z",
   "signals": [
+    {
+      "id": 1261971,
+      "title": "外包私活，熟悉 Java 和 小程序. 功能不多，会沟通理解需求的来。",
+      "url": "https://www.v2ex.com/t/1261971",
+      "author": "Foxalone",
+      "created": 1796292571,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "Java"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
+    },
     {
       "id": 1261374,
       "title": "[需求找人] 爬数据，有人能接吗？",
       "url": "https://www.v2ex.com/t/1261374",
       "author": "DevYuFeng",
       "created": 1796130655,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -20,7 +35,7 @@
       "url": "https://www.v2ex.com/t/1261128",
       "author": "yozi",
       "created": 1796088001,
-      "daysAgo": 1,
+      "daysAgo": 3,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -33,12 +48,12 @@
       "url": "https://www.v2ex.com/t/1260272",
       "author": "warmheartli",
       "created": 1795751423,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     },
     {
       "id": 1260249,
@@ -46,12 +61,12 @@
       "url": "https://www.v2ex.com/t/1260249",
       "author": "Dionysus19",
       "created": 1795749301,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1258344,
@@ -59,31 +74,16 @@
       "url": "https://www.v2ex.com/t/1258344",
       "author": "Jack66",
       "created": 1795082985,
-      "daysAgo": 13,
+      "daysAgo": 14,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258344  Final URL: https://www.v2ex.com/t/1258344  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1258054,
-      "title": "[杭州]坐班兼职 AI 产品交互设计师（兼 UI）、软件测试工程师（AI 应用方向",
-      "url": "https://www.v2ex.com/t/1258054",
-      "author": "corgiyun",
-      "created": 1794992545,
-      "daysAgo": 14,
-      "budget": null,
-      "techs": [
-        "AI"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258054  Final URL: https://www.v2ex.com/t/1258054  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     }
   ],
   "techs": [
-    "AI"
+    "Java"
   ],
   "total_fetched": 10,
   "total_signals": 6
