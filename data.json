@@ -1,20 +1,33 @@
 {
-  "timestamp": "2026-12-04T02:57:22.757371Z",
+  "timestamp": "2026-12-05T10:21:55.296701Z",
   "signals": [
+    {
+      "id": 1262243,
+      "title": "外包任务：交付稳定 Gemini 中转站信息，每合格交付 200 元；号池解决方案 10000 元",
+      "url": "https://www.v2ex.com/t/1262243",
+      "author": "yjpeminem0604",
+      "created": 1796376241,
+      "daysAgo": 1,
+      "budget": null,
+      "techs": [],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
     {
       "id": 1261971,
       "title": "外包私活，熟悉 Java 和 小程序. 功能不多，会沟通理解需求的来。",
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 0,
+      "daysAgo": 2,
       "budget": null,
       "techs": [
         "Java"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1261374,
@@ -22,7 +35,7 @@
       "url": "https://www.v2ex.com/t/1261374",
       "author": "DevYuFeng",
       "created": 1796130655,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -35,7 +48,7 @@
       "url": "https://www.v2ex.com/t/1261128",
       "author": "yozi",
       "created": 1796088001,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -48,12 +61,12 @@
       "url": "https://www.v2ex.com/t/1260272",
       "author": "warmheartli",
       "created": 1795751423,
-      "daysAgo": 6,
+      "daysAgo": 8,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1260249,
@@ -61,25 +74,12 @@
       "url": "https://www.v2ex.com/t/1260249",
       "author": "Dionysus19",
       "created": 1795749301,
-      "daysAgo": 6,
+      "daysAgo": 8,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1258344,
-      "title": "历经两年搞了电商企微客服聚合聊天，有没有需要的老板",
-      "url": "https://www.v2ex.com/t/1258344",
-      "author": "Jack66",
-      "created": 1795082985,
-      "daysAgo": 14,
-      "budget": null,
-      "techs": [],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1258344  Final URL: https://www.v2ex.com/t/1258344  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     }
   ],
   "techs": [
