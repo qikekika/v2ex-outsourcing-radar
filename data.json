@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T12:56:40.938278Z",
+  "timestamp": "2026-12-09T14:27:25.515366Z",
   "signals": [
     {
       "id": 1262243,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -20,7 +20,7 @@
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [
         "Java"
@@ -35,7 +35,7 @@
       "url": "https://www.v2ex.com/t/1261374",
       "author": "DevYuFeng",
       "created": 1796130655,
-      "daysAgo": 6,
+      "daysAgo": 8,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -48,7 +48,7 @@
       "url": "https://www.v2ex.com/t/1261128",
       "author": "yozi",
       "created": 1796088001,
-      "daysAgo": 7,
+      "daysAgo": 8,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -61,30 +61,17 @@
       "url": "https://www.v2ex.com/t/1260272",
       "author": "warmheartli",
       "created": 1795751423,
-      "daysAgo": 11,
+      "daysAgo": 12,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
-    },
-    {
-      "id": 1260249,
-      "title": "求助：如何通过 Agent 控制一台 20 部手机农场主机做海外社媒运营？",
-      "url": "https://www.v2ex.com/t/1260249",
-      "author": "Dionysus19",
-      "created": 1795749301,
-      "daysAgo": 11,
-      "budget": null,
-      "techs": [],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260249  Final URL: https://www.v2ex.com/t/1260249  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     }
   ],
   "techs": [
     "Java"
   ],
   "total_fetched": 10,
-  "total_signals": 6
+  "total_signals": 5
 }
