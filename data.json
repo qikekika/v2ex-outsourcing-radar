@@ -1,18 +1,33 @@
 {
-  "timestamp": "2026-12-09T14:27:25.515366Z",
+  "timestamp": "2026-12-10T16:33:17.441340Z",
   "signals": [
+    {
+      "id": 1263719,
+      "title": "[个人接单] AI 自动化 / 管理后台 / API 集成 / 网站及软件定制开发，小需求也接",
+      "url": "https://www.v2ex.com/t/1263719",
+      "author": "bb_ok",
+      "created": 1796901493,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "AI"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263719  Final URL: https://www.v2ex.com/t/1263719  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
     {
       "id": 1262243,
       "title": "外包任务：交付稳定 Gemini 中转站信息，每合格交付 200 元；号池解决方案 10000 元",
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
     },
     {
       "id": 1261971,
@@ -20,14 +35,14 @@
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [
         "Java"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
     },
     {
       "id": 1261374,
@@ -35,7 +50,7 @@
       "url": "https://www.v2ex.com/t/1261374",
       "author": "DevYuFeng",
       "created": 1796130655,
-      "daysAgo": 8,
+      "daysAgo": 9,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -48,28 +63,16 @@
       "url": "https://www.v2ex.com/t/1261128",
       "author": "yozi",
       "created": 1796088001,
-      "daysAgo": 8,
+      "daysAgo": 9,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261128  Final URL: https://www.v2ex.com/t/1261128  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1260272,
-      "title": "想找人设计生产一个带对讲功能的智能手表设备，有 OPC 接单吗？",
-      "url": "https://www.v2ex.com/t/1260272",
-      "author": "warmheartli",
-      "created": 1795751423,
-      "daysAgo": 12,
-      "budget": null,
-      "techs": [],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1260272  Final URL: https://www.v2ex.com/t/1260272  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     }
   ],
   "techs": [
+    "AI",
     "Java"
   ],
   "total_fetched": 10,
