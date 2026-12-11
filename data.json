@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T16:33:17.441340Z",
+  "timestamp": "2026-12-11T17:48:21.973124Z",
   "signals": [
     {
       "id": 1263719,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1263719",
       "author": "bb_ok",
       "created": 1796901493,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [
         "AI"
@@ -17,17 +17,30 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263719  Final URL: https://www.v2ex.com/t/1263719  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
+      "id": 1263713,
+      "title": "[兼职/远程] 如果英语是你的工作语言，请进；自由远程，按周结算（最高 3000）",
+      "url": "https://www.v2ex.com/t/1263713",
+      "author": "vickyyyy1030",
+      "created": 1796898228,
+      "daysAgo": 1,
+      "budget": null,
+      "techs": [],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263713  Final URL: https://www.v2ex.com/t/1263713  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
+    {
       "id": 1262243,
       "title": "外包任务：交付稳定 Gemini 中转站信息，每合格交付 200 元；号池解决方案 10000 元",
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1261971,
@@ -35,14 +48,14 @@
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 7,
+      "daysAgo": 8,
       "budget": null,
       "techs": [
         "Java"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1261374,
@@ -50,25 +63,12 @@
       "url": "https://www.v2ex.com/t/1261374",
       "author": "DevYuFeng",
       "created": 1796130655,
-      "daysAgo": 9,
+      "daysAgo": 10,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261374  Final URL: https://www.v2ex.com/t/1261374  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1261128,
-      "title": "找个靠谱的设计",
-      "url": "https://www.v2ex.com/t/1261128",
-      "author": "yozi",
-      "created": 1796088001,
-      "daysAgo": 9,
-      "budget": null,
-      "techs": [],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261128  Final URL: https://www.v2ex.com/t/1261128  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     }
   ],
   "techs": [
