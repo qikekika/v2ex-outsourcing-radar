@@ -1,13 +1,29 @@
 {
-  "timestamp": "2026-12-11T17:48:21.973124Z",
+  "timestamp": "2026-12-12T16:40:03.964202Z",
   "signals": [
+    {
+      "id": 1264204,
+      "title": "需求：做一款美区苹果官网自动化下单，充值程序，熟悉 C++的",
+      "url": "https://www.v2ex.com/t/1264204",
+      "author": "fangxiao",
+      "created": 1797088588,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "C++",
+        "C"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264204  Final URL: https://www.v2ex.com/t/1264204  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
     {
       "id": 1263719,
       "title": "[个人接单] AI 自动化 / 管理后台 / API 集成 / 网站及软件定制开发，小需求也接",
       "url": "https://www.v2ex.com/t/1263719",
       "author": "bb_ok",
       "created": 1796901493,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [
         "AI"
@@ -22,7 +38,7 @@
       "url": "https://www.v2ex.com/t/1263713",
       "author": "vickyyyy1030",
       "created": 1796898228,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -35,7 +51,7 @@
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 7,
+      "daysAgo": 8,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -48,14 +64,14 @@
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 8,
+      "daysAgo": 9,
       "budget": null,
       "techs": [
         "Java"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     },
     {
       "id": 1261374,
@@ -63,7 +79,7 @@
       "url": "https://www.v2ex.com/t/1261374",
       "author": "DevYuFeng",
       "created": 1796130655,
-      "daysAgo": 10,
+      "daysAgo": 11,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -73,8 +89,10 @@
   ],
   "techs": [
     "AI",
+    "C",
+    "C++",
     "Java"
   ],
   "total_fetched": 10,
-  "total_signals": 5
+  "total_signals": 6
 }
