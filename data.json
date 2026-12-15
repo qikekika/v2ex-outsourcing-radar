@@ -1,13 +1,26 @@
 {
-  "timestamp": "2026-12-14T17:00:12.854677Z",
+  "timestamp": "2026-12-15T21:21:46.535339Z",
   "signals": [
+    {
+      "id": 1264658,
+      "title": "悬赏 300rmb，求各位大神请教电脑问题，",
+      "url": "https://www.v2ex.com/t/1264658",
+      "author": "ENXIN",
+      "created": 1797251302,
+      "daysAgo": 1,
+      "budget": null,
+      "techs": [],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
     {
       "id": 1264228,
       "title": "需求：做一款美区苹果官网自动化下单，礼品卡充值 ID 余额程序",
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -20,7 +33,7 @@
       "url": "https://www.v2ex.com/t/1263719",
       "author": "bb_ok",
       "created": 1796901493,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [
         "AI"
@@ -35,7 +48,7 @@
       "url": "https://www.v2ex.com/t/1263713",
       "author": "vickyyyy1030",
       "created": 1796898228,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -48,7 +61,7 @@
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 10,
+      "daysAgo": 11,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -61,27 +74,14 @@
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 11,
+      "daysAgo": 12,
       "budget": null,
       "techs": [
         "Java"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1261374,
-      "title": "[需求找人] 爬数据，有人能接吗？",
-      "url": "https://www.v2ex.com/t/1261374",
-      "author": "DevYuFeng",
-      "created": 1796130655,
-      "daysAgo": 13,
-      "budget": null,
-      "techs": [],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261374  Final URL: https://www.v2ex.com/t/1261374  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     }
   ],
   "techs": [
