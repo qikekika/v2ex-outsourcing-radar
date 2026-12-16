@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T21:21:46.535339Z",
+  "timestamp": "2026-12-16T13:17:00.202366Z",
   "signals": [
     {
       "id": 1264658,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -20,7 +20,7 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -33,7 +33,7 @@
       "url": "https://www.v2ex.com/t/1263719",
       "author": "bb_ok",
       "created": 1796901493,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [
         "AI"
@@ -48,7 +48,7 @@
       "url": "https://www.v2ex.com/t/1263713",
       "author": "vickyyyy1030",
       "created": 1796898228,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -61,7 +61,7 @@
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 11,
+      "daysAgo": 12,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -74,14 +74,14 @@
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 12,
+      "daysAgo": 13,
       "budget": null,
       "techs": [
         "Java"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     }
   ],
   "techs": [
