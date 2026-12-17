@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T13:17:00.202366Z",
+  "timestamp": "2026-12-17T08:11:32.465290Z",
   "signals": [
     {
       "id": 1264658,
@@ -12,7 +12,7 @@
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
     },
     {
       "id": 1264228,
@@ -20,7 +20,7 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -53,7 +53,7 @@
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263713  Final URL: https://www.v2ex.com/t/1263713  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263713  Final URL: https://www.v2ex.com/t/1263713  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
     },
     {
       "id": 1262243,
@@ -66,7 +66,7 @@
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     },
     {
       "id": 1261971,
