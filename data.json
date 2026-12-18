@@ -1,18 +1,31 @@
 {
-  "timestamp": "2026-12-17T08:11:32.465290Z",
+  "timestamp": "2026-12-18T07:53:16.372141Z",
   "signals": [
+    {
+      "id": 1265714,
+      "title": "关于接单报价开发完了，对方需要发票",
+      "url": "https://www.v2ex.com/t/1265714",
+      "author": "zzdz",
+      "created": 1797577396,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265714  Final URL: https://www.v2ex.com/t/1265714  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+    },
     {
       "id": 1264658,
       "title": "悬赏 300rmb，求各位大神请教电脑问题，",
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1264228,
@@ -20,7 +33,7 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -33,7 +46,7 @@
       "url": "https://www.v2ex.com/t/1263719",
       "author": "bb_ok",
       "created": 1796901493,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [
         "AI"
@@ -48,12 +61,12 @@
       "url": "https://www.v2ex.com/t/1263713",
       "author": "vickyyyy1030",
       "created": 1796898228,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263713  Final URL: https://www.v2ex.com/t/1263713  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263713  Final URL: https://www.v2ex.com/t/1263713  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     },
     {
       "id": 1262243,
@@ -61,12 +74,12 @@
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 12,
+      "daysAgo": 13,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1261971,
@@ -74,7 +87,7 @@
       "url": "https://www.v2ex.com/t/1261971",
       "author": "Foxalone",
       "created": 1796292571,
-      "daysAgo": 13,
+      "daysAgo": 14,
       "budget": null,
       "techs": [
         "Java"
@@ -89,5 +102,5 @@
     "Java"
   ],
   "total_fetched": 10,
-  "total_signals": 6
+  "total_signals": 7
 }
