@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T07:53:16.372141Z",
+  "timestamp": "2026-12-19T07:35:17.271919Z",
   "signals": [
     {
       "id": 1265714,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1265714",
       "author": "zzdz",
       "created": 1797577396,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -20,7 +20,7 @@
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -33,7 +33,7 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -46,7 +46,7 @@
       "url": "https://www.v2ex.com/t/1263719",
       "author": "bb_ok",
       "created": 1796901493,
-      "daysAgo": 7,
+      "daysAgo": 8,
       "budget": null,
       "techs": [
         "AI"
@@ -61,12 +61,12 @@
       "url": "https://www.v2ex.com/t/1263713",
       "author": "vickyyyy1030",
       "created": 1796898228,
-      "daysAgo": 7,
+      "daysAgo": 8,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263713  Final URL: https://www.v2ex.com/t/1263713  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263713  Final URL: https://www.v2ex.com/t/1263713  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
     },
     {
       "id": 1262243,
@@ -74,33 +74,17 @@
       "url": "https://www.v2ex.com/t/1262243",
       "author": "yjpeminem0604",
       "created": 1796376241,
-      "daysAgo": 13,
+      "daysAgo": 14,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
-    },
-    {
-      "id": 1261971,
-      "title": "外包私活，熟悉 Java 和 小程序. 功能不多，会沟通理解需求的来。",
-      "url": "https://www.v2ex.com/t/1261971",
-      "author": "Foxalone",
-      "created": 1796292571,
-      "daysAgo": 14,
-      "budget": null,
-      "techs": [
-        "Java"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1261971  Final URL: https://www.v2ex.com/t/1261971  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1262243  Final URL: https://www.v2ex.com/t/1262243  Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. War"
     }
   ],
   "techs": [
-    "AI",
-    "Java"
+    "AI"
   ],
   "total_fetched": 10,
-  "total_signals": 7
+  "total_signals": 6
 }
