@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T07:44:48.491942Z",
+  "timestamp": "2026-12-21T08:34:58.441453Z",
   "signals": [
     {
       "id": 1265714,
@@ -7,12 +7,12 @@
       "url": "https://www.v2ex.com/t/1265714",
       "author": "zzdz",
       "created": 1797577396,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265714  Final URL: https://www.v2ex.com/t/1265714  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265714  Final URL: https://www.v2ex.com/t/1265714  Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPT"
     },
     {
       "id": 1264658,
@@ -20,12 +20,12 @@
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPT"
     },
     {
       "id": 1264228,
@@ -33,12 +33,12 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 7,
+      "daysAgo": 8,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264228  Final URL: https://www.v2ex.com/t/1264228  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264228  Final URL: https://www.v2ex.com/t/1264228  Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPT"
     },
     {
       "id": 1263719,
@@ -46,14 +46,14 @@
       "url": "https://www.v2ex.com/t/1263719",
       "author": "bb_ok",
       "created": 1796901493,
-      "daysAgo": 9,
+      "daysAgo": 10,
       "budget": null,
       "techs": [
         "AI"
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263719  Final URL: https://www.v2ex.com/t/1263719  Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263719  Final URL: https://www.v2ex.com/t/1263719  Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPT"
     }
   ],
   "techs": [
