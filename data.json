@@ -1,18 +1,31 @@
 {
-  "timestamp": "2026-12-21T08:34:58.441453Z",
+  "timestamp": "2026-12-22T08:36:10.728521Z",
   "signals": [
+    {
+      "id": 1266579,
+      "title": "请教一下各位大佬，这个项目报价多少合适，15 万会不会太少",
+      "url": "https://www.v2ex.com/t/1266579",
+      "author": "LearningKid",
+      "created": 1797910269,
+      "daysAgo": 0,
+      "budget": 150000,
+      "techs": [],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1266579  Final URL: https://www.v2ex.com/t/1266579  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+    },
     {
       "id": 1265714,
       "title": "关于接单报价开发完了，对方需要发票",
       "url": "https://www.v2ex.com/t/1265714",
       "author": "zzdz",
       "created": 1797577396,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265714  Final URL: https://www.v2ex.com/t/1265714  Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPT"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265714  Final URL: https://www.v2ex.com/t/1265714  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     },
     {
       "id": 1264658,
@@ -20,7 +33,7 @@
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [],
       "contacts": [],
@@ -33,32 +46,15 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 8,
+      "daysAgo": 9,
       "budget": null,
       "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264228  Final URL: https://www.v2ex.com/t/1264228  Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPT"
-    },
-    {
-      "id": 1263719,
-      "title": "[个人接单] AI 自动化 / 管理后台 / API 集成 / 网站及软件定制开发，小需求也接",
-      "url": "https://www.v2ex.com/t/1263719",
-      "author": "bb_ok",
-      "created": 1796901493,
-      "daysAgo": 10,
-      "budget": null,
-      "techs": [
-        "AI"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263719  Final URL: https://www.v2ex.com/t/1263719  Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPT"
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264228  Final URL: https://www.v2ex.com/t/1264228  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     }
   ],
-  "techs": [
-    "AI"
-  ],
+  "techs": [],
   "total_fetched": 10,
   "total_signals": 4
 }
