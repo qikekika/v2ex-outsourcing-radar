@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T08:29:23.674085Z",
+  "timestamp": "2026-12-24T08:28:28.034489Z",
   "signals": [
     {
       "id": 1266579,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1266579",
       "author": "LearningKid",
       "created": 1797910269,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": 150000,
       "techs": [
         "Go"
@@ -22,7 +22,7 @@
       "url": "https://www.v2ex.com/t/1266005",
       "author": "runking",
       "created": 1797732635,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [
         "Go",
@@ -38,7 +38,7 @@
       "url": "https://www.v2ex.com/t/1265940",
       "author": "igaoger",
       "created": 1797674720,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [
         "Go",
@@ -49,27 +49,12 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265940  Final URL: https://www.v2ex.com/t/1265940  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
-      "id": 1265759,
-      "title": "梳理下最近半年聊的私活项目 都没后续",
-      "url": "https://www.v2ex.com/t/1265759",
-      "author": "xibobo",
-      "created": 1797585506,
-      "daysAgo": 4,
-      "budget": null,
-      "techs": [
-        "Go"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265759  Final URL: https://www.v2ex.com/t/1265759  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
-    },
-    {
       "id": 1265714,
       "title": "关于接单报价开发完了，对方需要发票",
       "url": "https://www.v2ex.com/t/1265714",
       "author": "zzdz",
       "created": 1797577396,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [
         "Go"
@@ -84,12 +69,14 @@
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 8,
+      "daysAgo": 9,
       "budget": null,
-      "techs": [],
+      "techs": [
+        "Go"
+      ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
       "id": 1264228,
@@ -97,7 +84,7 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 10,
+      "daysAgo": 11,
       "budget": null,
       "techs": [
         "Go"
@@ -112,7 +99,7 @@
       "url": "https://www.v2ex.com/t/1263993",
       "author": "mV2GK",
       "created": 1796990171,
-      "daysAgo": 11,
+      "daysAgo": 12,
       "budget": null,
       "techs": [
         "Go"
@@ -128,5 +115,5 @@
     "iOS"
   ],
   "total_fetched": 10,
-  "total_signals": 8
+  "total_signals": 7
 }
