@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T08:28:28.034489Z",
+  "timestamp": "2026-12-25T08:44:35.286819Z",
   "signals": [
     {
       "id": 1266579,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1266579",
       "author": "LearningKid",
       "created": 1797910269,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": 150000,
       "techs": [
         "Go"
@@ -17,12 +17,27 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1266579  Final URL: https://www.v2ex.com/t/1266579  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
+      "id": 1267545,
+      "title": "官网报价差一截，多半差在交付里有什么",
+      "url": "https://www.v2ex.com/t/1267545",
+      "author": "songxiangrong991",
+      "created": 1798174100,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267545  Final URL: https://www.v2ex.com/t/1267545  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
       "id": 1266005,
       "title": "[个人接单] iOS/macOS 提审被拒修复（2.1/3.1.2/5.1.1）、StoreKit 2 与 macOS 签名公证 / Sparkle 自动更新",
       "url": "https://www.v2ex.com/t/1266005",
       "author": "runking",
       "created": 1797732635,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [
         "Go",
@@ -38,7 +53,7 @@
       "url": "https://www.v2ex.com/t/1265940",
       "author": "igaoger",
       "created": 1797674720,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [
         "Go",
@@ -49,12 +64,27 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265940  Final URL: https://www.v2ex.com/t/1265940  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
+      "id": 1265759,
+      "title": "梳理下最近半年聊的私活项目 都没后续",
+      "url": "https://www.v2ex.com/t/1265759",
+      "author": "xibobo",
+      "created": 1797585506,
+      "daysAgo": 6,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265759  Final URL: https://www.v2ex.com/t/1265759  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
       "id": 1265714,
       "title": "关于接单报价开发完了，对方需要发票",
       "url": "https://www.v2ex.com/t/1265714",
       "author": "zzdz",
       "created": 1797577396,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [
         "Go"
@@ -69,7 +99,7 @@
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 9,
+      "daysAgo": 10,
       "budget": null,
       "techs": [
         "Go"
@@ -84,21 +114,6 @@
       "url": "https://www.v2ex.com/t/1264228",
       "author": "fangxiao",
       "created": 1797126773,
-      "daysAgo": 11,
-      "budget": null,
-      "techs": [
-        "Go"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264228  Final URL: https://www.v2ex.com/t/1264228  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
-    },
-    {
-      "id": 1263993,
-      "title": "[项目外包] 寻找专业 GIS 团队｜海洋渔业大数据与海陆一体化平台",
-      "url": "https://www.v2ex.com/t/1263993",
-      "author": "mV2GK",
-      "created": 1796990171,
       "daysAgo": 12,
       "budget": null,
       "techs": [
@@ -106,7 +121,7 @@
       ],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1263993  Final URL: https://www.v2ex.com/t/1263993  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264228  Final URL: https://www.v2ex.com/t/1264228  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     }
   ],
   "techs": [
@@ -115,5 +130,5 @@
     "iOS"
   ],
   "total_fetched": 10,
-  "total_signals": 7
+  "total_signals": 8
 }
