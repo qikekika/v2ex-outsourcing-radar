@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T08:44:35.286819Z",
+  "timestamp": "2026-12-26T08:20:22.628186Z",
   "signals": [
     {
       "id": 1266579,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1266579",
       "author": "LearningKid",
       "created": 1797910269,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": 150000,
       "techs": [
         "Go"
@@ -17,12 +17,27 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1266579  Final URL: https://www.v2ex.com/t/1266579  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
+      "id": 1267754,
+      "title": "小程序开工前，先问用户进来要办成哪一件事",
+      "url": "https://www.v2ex.com/t/1267754",
+      "author": "songxiangrong991",
+      "created": 1798255549,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267754  Final URL: https://www.v2ex.com/t/1267754  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
       "id": 1267545,
       "title": "官网报价差一截，多半差在交付里有什么",
       "url": "https://www.v2ex.com/t/1267545",
       "author": "songxiangrong991",
       "created": 1798174100,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [
         "Go"
@@ -37,7 +52,7 @@
       "url": "https://www.v2ex.com/t/1266005",
       "author": "runking",
       "created": 1797732635,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [
         "Go",
@@ -48,28 +63,12 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1266005  Final URL: https://www.v2ex.com/t/1266005  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
-      "id": 1265940,
-      "title": "AI 生成电商图 详情页 社媒视频 dianshangtu.com AI 生成电商图项目寻找接盘侠 域名转让",
-      "url": "https://www.v2ex.com/t/1265940",
-      "author": "igaoger",
-      "created": 1797674720,
-      "daysAgo": 5,
-      "budget": null,
-      "techs": [
-        "Go",
-        "AI"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265940  Final URL: https://www.v2ex.com/t/1265940  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
-    },
-    {
       "id": 1265759,
       "title": "梳理下最近半年聊的私活项目 都没后续",
       "url": "https://www.v2ex.com/t/1265759",
       "author": "xibobo",
       "created": 1797585506,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [
         "Go"
@@ -84,7 +83,7 @@
       "url": "https://www.v2ex.com/t/1265714",
       "author": "zzdz",
       "created": 1797577396,
-      "daysAgo": 7,
+      "daysAgo": 8,
       "budget": null,
       "techs": [
         "Go"
@@ -99,7 +98,7 @@
       "url": "https://www.v2ex.com/t/1264658",
       "author": "ENXIN",
       "created": 1797251302,
-      "daysAgo": 10,
+      "daysAgo": 11,
       "budget": null,
       "techs": [
         "Go"
@@ -107,28 +106,12 @@
       "contacts": [],
       "urgent": false,
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
-    },
-    {
-      "id": 1264228,
-      "title": "需求：做一款美区苹果官网自动化下单，礼品卡充值 ID 余额程序",
-      "url": "https://www.v2ex.com/t/1264228",
-      "author": "fangxiao",
-      "created": 1797126773,
-      "daysAgo": 12,
-      "budget": null,
-      "techs": [
-        "Go"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264228  Final URL: https://www.v2ex.com/t/1264228  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     }
   ],
   "techs": [
-    "AI",
     "Go",
     "iOS"
   ],
   "total_fetched": 10,
-  "total_signals": 8
+  "total_signals": 7
 }
