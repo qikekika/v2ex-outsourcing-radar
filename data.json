@@ -1,0 +1,117 @@
+{
+  "timestamp": "2026-12-26T08:20:22.628186Z",
+  "signals": [
+    {
+      "id": 1266579,
+      "title": "请教一下各位大佬，这个项目报价多少合适，15 万会不会太少",
+      "url": "https://www.v2ex.com/t/1266579",
+      "author": "LearningKid",
+      "created": 1797910269,
+      "daysAgo": 4,
+      "budget": 150000,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1266579  Final URL: https://www.v2ex.com/t/1266579  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1267754,
+      "title": "小程序开工前，先问用户进来要办成哪一件事",
+      "url": "https://www.v2ex.com/t/1267754",
+      "author": "songxiangrong991",
+      "created": 1798255549,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267754  Final URL: https://www.v2ex.com/t/1267754  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1267545,
+      "title": "官网报价差一截，多半差在交付里有什么",
+      "url": "https://www.v2ex.com/t/1267545",
+      "author": "songxiangrong991",
+      "created": 1798174100,
+      "daysAgo": 1,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267545  Final URL: https://www.v2ex.com/t/1267545  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1266005,
+      "title": "[个人接单] iOS/macOS 提审被拒修复（2.1/3.1.2/5.1.1）、StoreKit 2 与 macOS 签名公证 / Sparkle 自动更新",
+      "url": "https://www.v2ex.com/t/1266005",
+      "author": "runking",
+      "created": 1797732635,
+      "daysAgo": 6,
+      "budget": null,
+      "techs": [
+        "Go",
+        "iOS"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1266005  Final URL: https://www.v2ex.com/t/1266005  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1265759,
+      "title": "梳理下最近半年聊的私活项目 都没后续",
+      "url": "https://www.v2ex.com/t/1265759",
+      "author": "xibobo",
+      "created": 1797585506,
+      "daysAgo": 7,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265759  Final URL: https://www.v2ex.com/t/1265759  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1265714,
+      "title": "关于接单报价开发完了，对方需要发票",
+      "url": "https://www.v2ex.com/t/1265714",
+      "author": "zzdz",
+      "created": 1797577396,
+      "daysAgo": 8,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265714  Final URL: https://www.v2ex.com/t/1265714  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1264658,
+      "title": "悬赏 300rmb，求各位大神请教电脑问题，",
+      "url": "https://www.v2ex.com/t/1264658",
+      "author": "ENXIN",
+      "created": 1797251302,
+      "daysAgo": 11,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1264658  Final URL: https://www.v2ex.com/t/1264658  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    }
+  ],
+  "techs": [
+    "Go",
+    "iOS"
+  ],
+  "total_fetched": 10,
+  "total_signals": 7
+}
