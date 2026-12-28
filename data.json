@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T08:26:56.952177Z",
+  "timestamp": "2026-12-28T09:30:03.337358Z",
   "signals": [
     {
       "id": 1266579,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1266579",
       "author": "LearningKid",
       "created": 1797910269,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": 150000,
       "techs": [
         "Go"
@@ -22,7 +22,7 @@
       "url": "https://www.v2ex.com/t/1267870",
       "author": "yjpeminem0604",
       "created": 1798297733,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": 20000,
       "techs": [
         "Go"
@@ -32,12 +32,43 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267870  Final URL: https://www.v2ex.com/t/1267870  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
+      "id": 1268214,
+      "title": "[开发接单] 承接前端兼职、项目外包、整包开发、长期技术合作",
+      "url": "https://www.v2ex.com/t/1268214",
+      "author": "redbin",
+      "created": 1798443208,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1268214  Final URL: https://www.v2ex.com/t/1268214  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1268144,
+      "title": "用 AI 做出来的 App，上线以后还能不能继续改",
+      "url": "https://www.v2ex.com/t/1268144",
+      "author": "songxiangrong991",
+      "created": 1798431221,
+      "daysAgo": 0,
+      "budget": null,
+      "techs": [
+        "Go",
+        "AI"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1268144  Final URL: https://www.v2ex.com/t/1268144  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
       "id": 1267896,
       "title": "用 AI 做 App，需求怎么说清，生成的代码能不能直接上架",
       "url": "https://www.v2ex.com/t/1267896",
       "author": "songxiangrong991",
       "created": 1798335331,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [
         "Go",
@@ -53,7 +84,7 @@
       "url": "https://www.v2ex.com/t/1267754",
       "author": "songxiangrong991",
       "created": 1798255549,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [
         "Go"
@@ -68,7 +99,7 @@
       "url": "https://www.v2ex.com/t/1267545",
       "author": "songxiangrong991",
       "created": 1798174100,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [
         "Go"
@@ -76,37 +107,6 @@
       "contacts": [],
       "urgent": false,
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267545  Final URL: https://www.v2ex.com/t/1267545  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
-    },
-    {
-      "id": 1265940,
-      "title": "AI 生成电商图 详情页 社媒视频 dianshangtu.com AI 生成电商图项目寻找接盘侠 域名转让",
-      "url": "https://www.v2ex.com/t/1265940",
-      "author": "igaoger",
-      "created": 1797674720,
-      "daysAgo": 7,
-      "budget": null,
-      "techs": [
-        "Go",
-        "AI"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265940  Final URL: https://www.v2ex.com/t/1265940  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
-    },
-    {
-      "id": 1265759,
-      "title": "梳理下最近半年聊的私活项目 都没后续",
-      "url": "https://www.v2ex.com/t/1265759",
-      "author": "xibobo",
-      "created": 1797585506,
-      "daysAgo": 8,
-      "budget": null,
-      "techs": [
-        "Go"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1265759  Final URL: https://www.v2ex.com/t/1265759  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     }
   ],
   "techs": [
