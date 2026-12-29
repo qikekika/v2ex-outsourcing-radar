@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T09:30:03.337358Z",
+  "timestamp": "2026-12-29T09:15:05.909333Z",
   "signals": [
     {
       "id": 1266579,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1266579",
       "author": "LearningKid",
       "created": 1797910269,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": 150000,
       "techs": [
         "Go"
@@ -22,7 +22,7 @@
       "url": "https://www.v2ex.com/t/1267870",
       "author": "yjpeminem0604",
       "created": 1798297733,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": 20000,
       "techs": [
         "Go"
@@ -37,7 +37,7 @@
       "url": "https://www.v2ex.com/t/1268214",
       "author": "redbin",
       "created": 1798443208,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [
         "Go"
@@ -47,28 +47,12 @@
       "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1268214  Final URL: https://www.v2ex.com/t/1268214  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
     },
     {
-      "id": 1268144,
-      "title": "用 AI 做出来的 App，上线以后还能不能继续改",
-      "url": "https://www.v2ex.com/t/1268144",
-      "author": "songxiangrong991",
-      "created": 1798431221,
-      "daysAgo": 0,
-      "budget": null,
-      "techs": [
-        "Go",
-        "AI"
-      ],
-      "contacts": [],
-      "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1268144  Final URL: https://www.v2ex.com/t/1268144  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
-    },
-    {
       "id": 1267896,
       "title": "用 AI 做 App，需求怎么说清，生成的代码能不能直接上架",
       "url": "https://www.v2ex.com/t/1267896",
       "author": "songxiangrong991",
       "created": 1798335331,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [
         "Go",
@@ -84,7 +68,7 @@
       "url": "https://www.v2ex.com/t/1267754",
       "author": "songxiangrong991",
       "created": 1798255549,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [
         "Go"
@@ -99,7 +83,7 @@
       "url": "https://www.v2ex.com/t/1267545",
       "author": "songxiangrong991",
       "created": 1798174100,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [
         "Go"
@@ -114,5 +98,5 @@
     "Go"
   ],
   "total_fetched": 10,
-  "total_signals": 7
+  "total_signals": 6
 }
