@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T09:05:33.463262Z",
+  "timestamp": "2026-12-31T09:03:48.877368Z",
   "signals": [
     {
       "id": 1267870,
@@ -7,7 +7,7 @@
       "url": "https://www.v2ex.com/t/1267870",
       "author": "yjpeminem0604",
       "created": 1798297733,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": 20000,
       "techs": [
         "Go"
@@ -22,7 +22,7 @@
       "url": "https://www.v2ex.com/t/1268604",
       "author": "southcal",
       "created": 1798553546,
-      "daysAgo": 0,
+      "daysAgo": 1,
       "budget": null,
       "techs": [
         "Go"
@@ -37,7 +37,7 @@
       "url": "https://www.v2ex.com/t/1268214",
       "author": "redbin",
       "created": 1798443208,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [
         "Go"
@@ -52,7 +52,7 @@
       "url": "https://www.v2ex.com/t/1268144",
       "author": "songxiangrong991",
       "created": 1798431221,
-      "daysAgo": 2,
+      "daysAgo": 3,
       "budget": null,
       "techs": [
         "Go",
@@ -68,7 +68,7 @@
       "url": "https://www.v2ex.com/t/1267896",
       "author": "songxiangrong991",
       "created": 1798335331,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [
         "Go",
@@ -84,7 +84,7 @@
       "url": "https://www.v2ex.com/t/1267754",
       "author": "songxiangrong991",
       "created": 1798255549,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [
         "Go"
@@ -99,7 +99,7 @@
       "url": "https://www.v2ex.com/t/1267545",
       "author": "songxiangrong991",
       "created": 1798174100,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [
         "Go"
