@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T09:03:48.877368Z",
+  "timestamp": "2027-01-01T09:28:23.997539Z",
   "signals": [
     {
       "id": 1267870,
@@ -7,14 +7,12 @@
       "url": "https://www.v2ex.com/t/1267870",
       "author": "yjpeminem0604",
       "created": 1798297733,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": 20000,
-      "techs": [
-        "Go"
-      ],
+      "techs": [],
       "contacts": [],
       "urgent": false,
-      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267870  Final URL: https://www.v2ex.com/t/1267870  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267870  Final URL: https://www.v2ex.com/t/1267870  Warning: Target URL returned error 403: Forbidden Warning: This page maybe not yet fully "
     },
     {
       "id": 1268604,
@@ -22,7 +20,7 @@
       "url": "https://www.v2ex.com/t/1268604",
       "author": "southcal",
       "created": 1798553546,
-      "daysAgo": 1,
+      "daysAgo": 2,
       "budget": null,
       "techs": [
         "Go"
@@ -37,7 +35,7 @@
       "url": "https://www.v2ex.com/t/1268214",
       "author": "redbin",
       "created": 1798443208,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [
         "Go"
@@ -52,7 +50,7 @@
       "url": "https://www.v2ex.com/t/1268144",
       "author": "songxiangrong991",
       "created": 1798431221,
-      "daysAgo": 3,
+      "daysAgo": 4,
       "budget": null,
       "techs": [
         "Go",
@@ -68,7 +66,7 @@
       "url": "https://www.v2ex.com/t/1267896",
       "author": "songxiangrong991",
       "created": 1798335331,
-      "daysAgo": 4,
+      "daysAgo": 5,
       "budget": null,
       "techs": [
         "Go",
@@ -84,7 +82,7 @@
       "url": "https://www.v2ex.com/t/1267754",
       "author": "songxiangrong991",
       "created": 1798255549,
-      "daysAgo": 5,
+      "daysAgo": 6,
       "budget": null,
       "techs": [
         "Go"
@@ -99,7 +97,7 @@
       "url": "https://www.v2ex.com/t/1267545",
       "author": "songxiangrong991",
       "created": 1798174100,
-      "daysAgo": 6,
+      "daysAgo": 7,
       "budget": null,
       "techs": [
         "Go"
