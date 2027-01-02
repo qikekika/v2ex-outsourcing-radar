@@ -1,0 +1,103 @@
+{
+  "timestamp": "2027-01-02T08:53:08.407229Z",
+  "signals": [
+    {
+      "id": 1267870,
+      "title": "外包：2 万元预算，作品美化 Agent：实现不同主题的高精度交互游玩界面",
+      "url": "https://www.v2ex.com/t/1267870",
+      "author": "yjpeminem0604",
+      "created": 1798297733,
+      "daysAgo": 6,
+      "budget": 20000,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267870  Final URL: https://www.v2ex.com/t/1267870  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1268604,
+      "title": "快过年了，老板还欠我 4w 多尾款，怎么办",
+      "url": "https://www.v2ex.com/t/1268604",
+      "author": "southcal",
+      "created": 1798553546,
+      "daysAgo": 3,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1268604  Final URL: https://www.v2ex.com/t/1268604  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1268214,
+      "title": "[开发接单] 承接前端兼职、项目外包、整包开发、长期技术合作",
+      "url": "https://www.v2ex.com/t/1268214",
+      "author": "redbin",
+      "created": 1798443208,
+      "daysAgo": 5,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1268214  Final URL: https://www.v2ex.com/t/1268214  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1268144,
+      "title": "用 AI 做出来的 App，上线以后还能不能继续改",
+      "url": "https://www.v2ex.com/t/1268144",
+      "author": "songxiangrong991",
+      "created": 1798431221,
+      "daysAgo": 5,
+      "budget": null,
+      "techs": [
+        "Go",
+        "AI"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1268144  Final URL: https://www.v2ex.com/t/1268144  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1267896,
+      "title": "用 AI 做 App，需求怎么说清，生成的代码能不能直接上架",
+      "url": "https://www.v2ex.com/t/1267896",
+      "author": "songxiangrong991",
+      "created": 1798335331,
+      "daysAgo": 6,
+      "budget": null,
+      "techs": [
+        "Go",
+        "AI"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267896  Final URL: https://www.v2ex.com/t/1267896  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    },
+    {
+      "id": 1267754,
+      "title": "小程序开工前，先问用户进来要办成哪一件事",
+      "url": "https://www.v2ex.com/t/1267754",
+      "author": "songxiangrong991",
+      "created": 1798255549,
+      "daysAgo": 7,
+      "budget": null,
+      "techs": [
+        "Go"
+      ],
+      "contacts": [],
+      "urgent": false,
+      "snippet": "Title: Just a moment...  URL Source: http://www.v2ex.com/t/1267754  Final URL: https://www.v2ex.com/t/1267754  Warning: Target URL returned error 403: Forbidden  Markdown Content: ![Image 1: Icon for "
+    }
+  ],
+  "techs": [
+    "AI",
+    "Go"
+  ],
+  "total_fetched": 10,
+  "total_signals": 6
+}
